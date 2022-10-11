@@ -37,7 +37,6 @@ profile.cov
 .idea
 
 # VS Code
-.vscode
 
 # dashboard
 /dashboard/assets/flow-typed
@@ -50,3 +49,5 @@ profile.cov
 **/yarn-error.log
 cmd/geth/node/
 cmd/geth/__debug_bin
+config.bat
+node_modules
